@@ -44,8 +44,8 @@ string" in the current buffer.
 * `M-Shift-UpArrow` : Move line up to previous line
 * `M-Shift-DnArrow` : Move line down to next line
 ### Bookmarks
-* `C-x r m <name>`: Set bookmark point (with optional <name>)
-* `C-x r b <name>`: Return to (optionally named) bookmark
+* `C-x r m <name>`: Set bookmark point (with optional `<name>`)
+* `C-x r b <name>`: Return to (optionally `<name>`d) bookmark
 
 ## Editing
 * `C-c C-c`         : Comment region

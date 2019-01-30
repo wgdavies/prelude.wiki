@@ -54,7 +54,8 @@ string" in the current buffer.
 * `M-Shift-DnArrow` : Move line down to next line
 
 ## Searching
-* `M-%`     : Classic search
+* `C-s`     : Classic search 
+* `M-%`     : Classic search and replace
 * `S-p 4 g` : `grep` all project files for string at point/cursor
 
 ## Windows

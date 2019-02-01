@@ -50,6 +50,8 @@ string" in the current buffer.
 ## Editing
 * `C-c C-c`         : Comment region
 * `C-c C-\`         : Backslash-escape (line ends of) region
+* `C-M-h`           : Highlight (mark) function as region
+* `C-M-Tab`         : Run CLang-format on region
 * `M-Shift-UpArrow` : Move line up to previous line
 * `M-Shift-DnArrow` : Move line down to next line
 

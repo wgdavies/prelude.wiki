@@ -46,12 +46,18 @@ string" in the current buffer.
 ### Bookmarks
 * `C-x r m <name>`: Set bookmark point (with optional `<name>`)
 * `C-x r b <name>`: Return to (optionally `<name>`d) bookmark
+### Prelude
+* `C-c p f` : Ido project file navigator
 
 ## Editing
 * `C-c C-c`         : Comment region
 * `C-c C-\`         : Backslash-escape (line ends of) region
+* `C-M-h`           : Highlight (mark) function as region
+* `C-M-Tab`         : Run CLang-format on region
 * `M-Shift-UpArrow` : Move line up to previous line
 * `M-Shift-DnArrow` : Move line down to next line
+### Minibuffer
+* `C-r` : Edit search/replace minibuffer line(s)
 
 ## Searching
 * `C-s`     : Classic search 

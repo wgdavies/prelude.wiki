@@ -9,11 +9,15 @@ free to contribute suggestions!
 * `M` == Meta key, e.g Option button
 * `S` == Super key, e.g Command or Diamond button
 
+Keys that are connected by `-`s are chorded; e.g `C-M-\` means "Press and 
+hold the Control and Meta keys whilst typing the `\` key", as opposed to a 
+modal command string. 
+
 Modal commands are strings preceded by a control sequence. Thus, `C-c p 4 g` 
 means "Type Control-C, release, then type the `p`, `4`, and `g` keys in 
 order. Text surrounded by `<angle brackets>` indicates text entered by the 
 user, e.g `C-s <search string>` to run the search mode and find "search 
-string" in the current buffer. 
+string" in the current buffer.
 
 > **NOTE** 
 > 
@@ -51,6 +55,7 @@ string" in the current buffer.
 
 ## Editing
 * `C-c C-c`         : Comment region
+* `C-M-\`           : Indent region to correct contextual scope
 * `C-c C-\`         : Backslash-escape (line ends of) region
 * `C-M-h`           : Highlight (mark) function as region
 * `C-M-Tab`         : Run CLang-format on region

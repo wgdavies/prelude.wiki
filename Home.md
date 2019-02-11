@@ -52,6 +52,7 @@ string" in the current buffer.
 * `C-x r b <name>`: Return to (optionally `<name>`d) bookmark
 ### Prelude
 * `C-c p f` : Ido project file navigator
+* `C-c k`   : Kill all buffers except current
 
 ## Editing
 * `C-c C-c`         : Comment region
@@ -73,6 +74,7 @@ string" in the current buffer.
 * `C-x 2` : Create a new window below this one
 * `C-x 3` : Create a new window next to this one
 * `C-x +` : Balance all windows
+* `C-c k` : Kill all buffers except current
 
 ## Open Terminal
 * `C-c t`   : Runs the ANSI Terminal emulator (generally the best option)

@@ -4,6 +4,7 @@ can be tricky. Here is a list of the some of the most common Emacs / Prelude
 keybindings (shortcuts) that I use. Hope they are of use to you or feel 
 free to contribute suggestions! 
 
+
 ### Legend
 * `C` == Control key; thus, `C-c` means Control-C, `C-x` means Control-X, &c
 * `M` == Meta key, e.g Option button
@@ -26,9 +27,11 @@ string" in the current buffer.
 > search strings, &c). Note also that mode strings may include the spacebar 
 > which will be delineated as `Spc`, e.g: `C-Spc` (to set a marker). 
 
+
 ## Help
 * `C-h b` : Find keybinding (shortcut) for Emacs command
             (e.g "beginning-of-line")
+
 
 ## Navigating
 ### Lines
@@ -38,6 +41,7 @@ string" in the current buffer.
 * `C-n`           : Move point down to next line
 * `M-p`           : Move previous line up to point
 * `M-p`           : Move next line down to point
+
 ### Regions
 * `M-a`             : Beginning of statement
 * `M-e`             : End of statement
@@ -47,28 +51,37 @@ string" in the current buffer.
 * `C-M-p`           : Jump to previous list (like statement)
 * `M-Shift-UpArrow` : Move line up to previous line
 * `M-Shift-DnArrow` : Move line down to next line
+
 ### Bookmarks
 * `C-x r m <name>`: Set bookmark point (with optional `<name>`)
 * `C-x r b <name>`: Return to (optionally `<name>`d) bookmark
+
 ### Prelude
 * `C-c p f` : Ido project file navigator
 * `C-c k`   : Kill all buffers except current
 
 ## Editing
-* `C-c C-c`         : Comment region
+### Lines
+* `M-Shift-UpArrow` : Move line up to previous line
+* `M-Shift-DnArrow` : Move line down to next line
+* `S-j`             : Join next line to end of this line
+
+### Regions
+* `M-;`             : Un/Comment region
 * `C-M-\`           : Indent region to correct contextual scope
 * `C-c C-\`         : Backslash-escape (line ends of) region
 * `C-M-h`           : Highlight (mark) function as region
 * `C-M-Tab`         : Run CLang-format on region
-* `M-Shift-UpArrow` : Move line up to previous line
-* `M-Shift-DnArrow` : Move line down to next line
+
 ### Minibuffer
 * `C-r` : Edit search/replace minibuffer line(s)
+
 
 ## Searching
 * `C-s`     : Classic search 
 * `M-%`     : Classic search and replace
 * `S-p 4 g` : `grep` all project files for string at point/cursor
+
 
 ## Windows
 * `C-x 2` : Create a new window below this one
@@ -76,10 +89,12 @@ string" in the current buffer.
 * `C-x +` : Balance all windows
 * `C-c k` : Kill all buffers except current
 
+
 ## Open Terminal
 * `C-c t`   : Runs the ANSI Terminal emulator (generally the best option)
 * `C-x m`   : Runs the Emacs Shell (for LISP interpretation, &c)
 * `C-x M-m` : Runs a dumb terminal session 
+
 
 # References
 https://wikemacs.org/wiki/C-ide

@@ -29,8 +29,12 @@ string" in the current buffer.
 
 
 ## Help
-* `C-h b` : Find keybinding (shortcut) for Emacs command
-            (e.g "beginning-of-line")
+* `C-h b`  : Find keybinding (shortcut) for Emacs command
+             (e.g "beginning-of-line")
+* `C-x C-f`: HELP! I've fallen into a `helm-help` buffer and I can't get out!
+             This is the standard file-open command, of course, which breaks
+             the chain of madness and lets us get back to a previously-opened
+             or new file.
 
 
 ## Navigating
